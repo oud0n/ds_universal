@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-device="iphone">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ja="車載動画のメーター部品・配置・色をカスタマイズする — LapLoupe の使い方" data-en="Customise video overlay gauges and layouts — LapLoupe guide">車載動画のメーター部品・配置・色をカスタマイズする — LapLoupe の使い方</title>
+<meta name="description" content="車載動画に重ねる速度・G・タイム差・コース図などの部品を選び、配置・色・大きさを変え、自分の並びとして保存します。ロゴの画像や CSV の値も使えます。作成・編集はパソコンで行います。">
+<link rel="canonical" href="https://oud0n.github.io/ds_universal/help/f1-layout.html">
+<link rel="stylesheet" href="help.css">
+<script src="help.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="home" href="index.html" data-keep><span class="l-ja">LapLoupe の使い方</span><span class="l-en">LapLoupe guide</span></a>
+    <div class="switch" role="group" aria-label="device">
+      <button data-set-device="iphone">iPhone</button><button data-set-device="android">Android</button><button data-set-device="desktop"><span class="l-ja">デスクトップ</span><span class="l-en">Desktop</span></button><button data-set-device="browser"><span class="l-ja">ブラウザ</span><span class="l-en">Browser</span></button>
+    </div>
+    <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
+  </header>
+
+  <h1><span class="l-ja">車載動画のメーター部品・配置・色をカスタマイズする</span><span class="l-en">Customise video overlay gauges and layouts</span></h1>
+  <p class="lead"><span class="l-ja">車載動画に重ねる速度・G・タイム差・コース図などの部品を選び、配置・色・大きさを変え、自分の並びとして保存します。ロゴの画像や CSV の値も使えます。作成・編集はパソコンで行います。</span><span class="l-en">Choose speed, G-force, time delta, course maps and other video overlay components. Customise their layout, colours and sizes, then save your layout. Use logos and CSV values too. Create and edit layouts on a computer.</span></p>
+
+  <ol class="steps dev d-desktop d-browser">
+    <li class="">
+      <span class="l-ja">動画の画面の <span class="ui">メーターの配置</span> を押します。部品をつかんで動かし、右下の角で大きさを変えます。右の欄で部品を選ぶと、値・色・目盛りなどを変えられます。</span><span class="l-en">Press <span class="ui">Meter layout</span> on the video screen. Drag parts to move them and drag the bottom-right corner to resize. Select a part in the right panel to change its value, colour, scale and so on.</span>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/f1/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/f1/desktop-en-1.webp" alt="" loading="lazy"></figure>
+    </li>
+    <li class="">
+      <span class="l-ja">部品を足すときは、下の選びで種類 (値の棒・数字の欄・ハンドル・グラフの帯・コース図・拡大した地図・タイム差の棒・画像 (ロゴなど) ほか) を選んで <span class="ui">足す</span> を押します。画像は PNG・JPEG などを選びます。</span><span class="l-en">To add a part, choose its type (bar, number, steering wheel, graph strip, course map, close-up map, delta bar, image (logo) and more) and press <span class="ui">Add</span>. For an image, pick a PNG, JPEG or similar.</span>
+      
+    </li>
+    <li class="">
+      <span class="l-ja">スマートフォンの枠や走行比較の枠のような狭い枠には、<span class="ui">小さな枠</span> に切り替えて、大きく読める部品だけの並びを作れます。</span><span class="l-en">For narrow tiles (phones, comparison tiles), switch to <span class="ui">Small view</span> and make a layout with only parts that stay readable.</span>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/f1/desktop-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/f1/desktop-en-2.webp" alt="" loading="lazy"></figure>
+    </li>
+    <li class="">
+      <span class="l-ja">名前を付けて <span class="ui">保存</span> します。保管場所の overlays フォルダに入るので、iPhone でも選べます。<span class="ui">書き出す</span> / <span class="ui">読み込む</span> で人に渡すこともできます。</span><span class="l-en">Give it a name and press <span class="ui">Save</span>. It is stored in the overlays folder of your storage, so the iPhone can use it too. <span class="ui">Export</span> / <span class="ui">Import</span> let you share it.</span>
+      
+    </li>
+  </ol>
+
+  <ol class="steps dev d-iphone d-android">
+    <li class="">
+      <span class="l-ja">スマートフォンでは、動画の上の選びで並びを選びます (作る・直すのはパソコンで)。選んだ並びは、その走行に覚えます。</span><span class="l-en">On the phone, choose a layout with the selector above the video (create and edit them on a computer). The choice is remembered for that run.</span>
+      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/f1/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/f1/phone-en-1.webp" alt="" loading="lazy"></figure>
+    </li>
+  </ol>
+
+  <div class="pager">
+    <a href="e4-export.html" data-keep>← <span class="l-ja">車載動画に速度・Gメーターを重ねて書き出す</span><span class="l-en">Export onboard video with speed and G-force overlays</span></a>
+    <a href="g1-csv.html" data-keep><span class="l-ja">GPSロガー・OBDの CSV データを読み込む</span><span class="l-en">Import CSV data from GPS loggers and OBD</span> →</a>
+  </div>
+</main>
+</body>
+</html>
