@@ -23,7 +23,6 @@
 ![Windowsの検証状況](https://img.shields.io/badge/Windows-unverified-amber)
 ![デバイス](https://img.shields.io/badge/Device-DigSpice%20IV-red)
 ![ライセンス](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-oud0n-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/oud0n)
 
 > [!WARNING]
 > **Windows（x64）版は実機で未確認です。** macOS（Apple Silicon）版は動作確認済み、iPhone / iPad 版は App Store で配信しています。Windows 版もビルドして配布していますが、実機ではまだ確かめていません。Windows でお使いの方の報告（Issue / PR）をお待ちしています。
@@ -155,14 +154,6 @@ codesign --force --deep --sign - "/Applications/LapLoupe.app"
 | [Zenn の記事](https://zenn.dev/oud0n/articles/ace1347602c574) | このアプリを作った経緯と、デジスパイスの USB 通信の仕組み |
 
 不具合の報告や要望は [Issue](https://github.com/oud0n/ds_universal/issues) へ。計測線の位置が違うときは [コースデータの Issue](https://github.com/oud0n/ds_universal/issues/new?template=course.yml) でお知らせください。
-
----
-
-## ☕ 開発者を支援（Buy Me a Coffee）
-
-LapLoupe は個人で作っている、無料のソフトです。走行費や Mac 版の維持、動画の機能の開発を続けるため、コーヒー 1 杯（$3〜）から支援していただけると励みになります。
-
-👉 **[Buy Me a Coffee で oud0n を支援する](https://buymeacoffee.com/oud0n)**
 
 ---
 

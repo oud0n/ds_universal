@@ -22,7 +22,6 @@ Guides by task:
 ![Windows verification](https://img.shields.io/badge/Windows-unverified-amber)
 ![Device](https://img.shields.io/badge/Device-DigSpice%20IV-red)
 ![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-oud0n-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/oud0n)
 
 > [!WARNING]
 > **The Windows (x64) build has not been tested on real hardware.** The macOS (Apple Silicon) build is tested, and the iPhone / iPad app is available on the App Store. Windows builds are also published. Reports from Windows users (issues / pull requests) are very welcome.
@@ -155,14 +154,6 @@ codesign --force --deep --sign - "/Applications/LapLoupe.app"
 | [Zenn article (Japanese)](https://zenn.dev/oud0n/articles/ace1347602c574) | why this app was made, and how the DigSpice's USB communication works |
 
 Report bugs or send requests in [Issues](https://github.com/oud0n/ds_universal/issues). If a timing line is in the wrong place, please open a [course data issue](https://github.com/oud0n/ds_universal/issues/new?template=course.yml).
-
----
-
-## ☕ Support the developer (Buy Me a Coffee)
-
-LapLoupe is a free, personal project. Your support, from the price of a coffee ($3 and up), helps cover track days, keeping up the Mac version, and further work on the video features.
-
-👉 **[Support oud0n on Buy Me a Coffee](https://buymeacoffee.com/oud0n)**
 
 ---
 
