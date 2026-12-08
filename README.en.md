@@ -1,3 +1,5 @@
+> **This repository has moved to [oud0n/laploupe](https://github.com/oud0n/laploupe).** Please use the new repository for the latest information, downloads and bug reports. The browser version is at <https://oud0n.github.io/laploupe/>.
+
 <p align="center"><img src="build/icon.svg" width="128" height="128" alt="LapLoupe icon"></p>
 
 # LapLoupe — GPS Lap Timer & Track Log Analyzer

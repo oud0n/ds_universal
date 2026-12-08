@@ -1,3 +1,5 @@
+> **このリポジトリは [oud0n/laploupe](https://github.com/oud0n/laploupe) へ移りました。** 最新の案内・ダウンロード・不具合の報告は新しいリポジトリを見てください。ブラウザ版は <https://oud0n.github.io/laploupe/> です。
+
 <p align="center"><img src="build/icon.svg" width="128" height="128" alt="LapLoupe のアイコン"></p>
 
 # LapLoupe（ラップルーペ）— GPSラップタイマー・走行ログ解析
